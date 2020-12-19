@@ -15,6 +15,6 @@
 ***
 ### Structure:
 - Usually every folder has two files:
-  - `section.tex`: put content in this file
+  - `section.tex`: put section content in this file
   - `section_wrapper.tex`: imports its `section.tex`and it's used to produce documents. 
   - GDD and MDA are wrappers di per se.
