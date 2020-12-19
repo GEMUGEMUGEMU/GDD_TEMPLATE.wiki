@@ -5,7 +5,7 @@
 ### Generate documents!
 1. From GDD_TEPLATE folder go to ./Utils/global_variables.makefile 
 2. Set your project name in _**PRJCT_NAME**_. 
-> I have left as an example `PRJCT_NAME=NISHIKIGOI`
+> For example `PRJCT_NAME=NISHIKIGOI`
 3. Form the terminal, open GDD_TEMPLATE folder and execute `make`.
 4. All generated documents will be in GDD_TEMPLATE folder.
 
