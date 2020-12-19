@@ -15,6 +15,6 @@
 ***
 ### Structure:
 - Usually every folder has two files:
-  - `name_componet.tex`: put content in this file
-  - `name_componet_wrapper.tex`: imports its `name_componet.tex`and documents are created from it. 
+  - `section.tex`: put content in this file
+  - `section_wrapper.tex`: imports its `section.tex`and it's used to produce documents. 
   - GDD and MDA are wrappers di per se.
